@@ -4,29 +4,158 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML Tutorial:694259014</title>
+    <title>HTML Tutorial: 694259004</title>
+
+    <!-- internal style sheet -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.5;
+            margin: 40px;
+        }
+
+        h1 {
+            color: red;
+            font-size: 48px;
+        }
+
+        h2 {
+            color: blue;
+        }
+
+        .color-heading {
+            color: rgb(34, 84, 150);
+        }
+
+        pre {
+            background-color: yellow;
+            border-left: 4px solid black;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+
+
+
+        footer {
+            background-color: black;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+    </style>
 </head>
 
-<body>
-    <h1>"color-heading">HTML Tutorial</h1>
+<body id="top">
+    <h1 class="color-heading">HTML Tutorial by Tanawat Konngan</h1>
     <p>Welcome to the HTML tutorial. Click on the topics below to start learning:</p>
 
-    <h2>Topics Tanawat</h2>
+    <h2 class="color-heading">Topics</h2>
     <ul>
-        <li>Introduction to HTML</li>
-        <li>HTML Document Structure</li>
-        <li>Heading</li>
-        <li>Paragraph</li>
-        <li>Text Formatting</li>
-        <li>Creating Links</li>
-        <li>Lists (Ordered and Unordered)</li>
-        <li>Adding Images</li>
-        <li>Creating Tables</li>
-        <li>HTML Forms</li>
-        <li>Embedding Multimedia (Audio & Video)</li>
-        <li>Semantic HTML</li>
-        <li>Workshop</li>
+        <li><a href="#intro">Introduction to HTML</a></li>
+        <li><a href="#structure">HTML Document Structure</a></li>
+        <li><a href="#heading"><a href="heading">heading</a></a></li>
+        <li><a href="#paragraph">Paragraph</a></li>
+        <li><a href="#formatting">Text Formatting</a></li>
+        <li><a href="#links">Creating Links</a></li>
+        <li><a href="#lists">Lists (Ordered and Unordered)</a></li>
+        <li><a href="#images">Adding Images</a></li>
+        <li><a href="#tables">Creating Tables</a></li>
+        <li><a href="#forms">HTML Forms</a></li>
+        <li><a href="#multimedia">Embedding Multimedia (Audio &amp; Video)</a></li>
+        <li><a href="#semantic">Semantic HTML</a></li>
+        <li><a href="#workshop"><a href="workshop">Workshop</a></a></li>
     </ul>
+    <hr>
+
+    <h2 id="intro">Introduction to HTML</h2>
+    <pre>
+- HTML stands for Hyper Text Markup Language
+- HTML is the standard markup language for creating Web pages
+- HTML describes the structure of a Web page
+- HTML consists of a series of elements
+- HTML elements tell the browser how to display the content
+- HTML elements are represented by tags
+- HTML tags label pieces of content such as "heading", "paragraph", "table", and so on
+- Browsers do not display the HTML tags, but use them to render the content of the page
+- HTML can embed programs written in a scripting language such as JavaScript, which affects the behavior and content of web pages
+- HTML is not a programming language, but a markup language</pre>
+    <p><a href="#top">TOP</a></p>
+
+    <hr>
+
+    <h2 id="structure">HTML Document Structure</h2>
+    <p>An HTML document has the following basic structure...</p>
+    <pre>
+    &lt;!DOCTYPE html&gt;: ระบุว่าเป็นเอกสาร HTML5
+    &lt;html&gt;: เป็นรากของเอกสาร HTML ทั้งหมด
+    &lt;head&gt;: ส่วนที่ใช้เก็บข้อมูลเมตา เช่น &lt;title&gt; ชื่อหน้าเว็บ
+    &lt;body&gt;: ส่วนที่จะแสดงผลบนหน้าเว็บ
+
+    องค์ประกอบสำคัญของ HTML
+    แท็ก (Tags):
+- แท็กเริ่มต้น (Opening Tag): เช่น &lt;h1&gt;
+- แท็กปิด (Closing Tag): เช่น &lt;/h1&gt;    
+
+    แอตทริบิวต์ (Attributes): คุณสมบัติของแท็ก
+- ใช้เพื่อกำหนดคุณสมบัติเพิ่มเติม เช่น href, src, width, height
+    ตัวอย่าง: &lt;h1&gt;Hello, World!&lt;/h1&gt;
+    &lt;img src="image.jpg" alt="A description of the image"&gt;
+    </pre>
+
+    <p><a href="#top">TOP</a></p>
+    <hr>
+
+    <h2 id="heading">heading</h2>
+    <p>workshop</p>
+    <pre>
+    HTML headings are defined with the <h1> to <h6> tags...
+        - &lt;h1&gt;: Heading 1
+        - &lt;h2&gt;: Heading 2
+        - &lt;h3&gt;: Heading 3
+        - &lt;h4&gt;: Heading 4
+        - &lt;h5&gt;: Heading 5
+        - &lt;h6&gt;: Heading 6
+    </pre>
+    <p><a href="#top">TOP</a></p>
+    <hr />
+
+    <h2 id="workshop">More My Workshop</h2>
+    <ul>
+        <li>workshop01</li>
+        <li>workshop02</li>
+        <li>workshope03</li>
+    </ul>
+    <p><a href="#top">TOP</a></p>
+
+
+
+
+
+    HTML headings are defined with the <h1> to <h6> tags...
+            - &lt;h1&gt;: Heading 1
+            - &lt;h2&gt;: Heading 2
+            - &lt;h3&gt;: Heading 3
+            - &lt;h4&gt;: Heading 4
+            - &lt;h5&gt;: Heading 5
+            - &lt;h6&gt;: Heading 6
+            Top
+
+
+
+            <footer>
+                <p>&copy; Web Tutorial by Tanawat Konngan </p>
+            </footer>
+
+
+
+
+
+
 </body>
 
 </html>
